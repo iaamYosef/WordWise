@@ -20,8 +20,6 @@ Build your vocabulary with short flashcard sessions on Android. Review words and
 
 [Report a bug or suggest a feature](https://github.com/iaamYosef/WordWise/issues). For bugs, include your Android version, the APK you installed, and steps to reproduce the issue. Please leave out personal information.
 
-If WordWise is useful to you, select **Star** at the top of this page to support the project.
-
 ---
 
 WordWise is closed source. This repository provides downloads and support. © Yosef Taheri.
